@@ -1,0 +1,16 @@
+{
+  "compilerOptions": {
+    "rootDir": "./src",
+    "outDir": "./dist",
+    "module": "commonjs",
+    "target": "ES2020",
+    "esModuleInterop": true,
+    "disableReferencedProjectLoad": true,
+    "noEmitOnError": true,
+    //type checking options
+    "strict": true, // enable all strict type-checking options
+    "noUnusedLocals": true, // helps you detect unused variable
+    "noUnusedParameters": true, // helps you detect unused function parameters
+    "noFallthroughCasesInSwitch": true // helps you detect switch cases without break or return
+  }
+}

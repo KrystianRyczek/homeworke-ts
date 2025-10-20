@@ -1,0 +1,17 @@
+{
+  "name": "sprint-1-ts",
+  "version": "1.0.0",
+  "description": "Type script",
+  "license": "ISC",
+  "author": "Krystian Ryczek",
+  "type": "commonjs",
+  "scripts": {
+    "start": "tsc-watch"
+  },
+  "dependencies": {
+    "@types/node": "^24.7.2"
+  },
+  "devDependencies": {
+    "tsc-watch": "^7.2.0"
+  }
+}
